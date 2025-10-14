@@ -2,9 +2,8 @@
 name = "analytics-dashboard"
 version = "1.0.0"
 description = "Enterprise-grade Analytics Dashboard with real-time metrics and insights"
-authors = ["Your Team <team@example.com>"]
+authors = ["Jonathan Reyes <esferasmxn@gmail.com>"]
 readme = "README.md"
-python = "^3.11"
 
 [tool.poetry.dependencies]
 python = "^3.11"

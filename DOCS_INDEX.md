@@ -36,6 +36,38 @@ Start here if this is your first time:
   - Troubleshooting tips
   - Performance tips
 
+### Security & Improvements 🆕
+
+- **[SECURITY.md](SECURITY.md)** - Security best practices & hardening
+  - Implemented security measures
+  - Production security checklist
+  - Security testing guide
+  - Incident response plan
+
+- **[IMPROVEMENTS.md](IMPROVEMENTS.md)** - Technical roadmap & optimizations
+  - Current project analysis
+  - Priority recommendations
+  - Performance optimizations
+  - Sprint-based roadmap
+
+- **[EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md)** - Executive analysis report
+  - Project evaluation (4.5/5 ⭐)
+  - Industry comparison
+  - Effort estimation
+  - Strategic roadmap
+
+- **[REVIEW_SUMMARY.md](REVIEW_SUMMARY.md)** - Complete review summary
+  - Before/after comparison
+  - All improvements made
+  - Files created/modified
+  - Next steps
+
+- **[ACTIVATION_GUIDE.md](ACTIVATION_GUIDE.md)** - Step-by-step implementation
+  - How to activate rate limiting
+  - Complete missing repositories
+  - Enable all improvements
+  - Verification steps
+
 ## 🎯 By Task
 
 ### "I want to set up the project"

@@ -118,6 +118,16 @@ class RedisService:
             logger.error(f"Redis INCRBY error for key {key}: {e}")
             return None
     
+    async def expire(self, key: str, seconds: int) -> bool:
+        """Set key expiration time."""
+        if not self._redis:
+            return False
+        try:
+            return await self._redis.expire(key, seconds)
+        except Exception as e:
+            logger.error(f"Redis EXPIRE error for key {key}: {e}")
+            return False
+    
     async def get_many(self, keys: List[str]) -> List[Optional[str]]:
         """Get multiple values."""
         if not self._redis:
